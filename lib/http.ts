@@ -46,7 +46,7 @@ export function sameOrigin(request: Request) {
   }
   const here = new URL(request.url).origin;
   const configured = process.env.NEXT_PUBLIC_SITE_URL;
-  return origin === here || (configured !== undefined && origin === configured);
+  return origin === here || Boolean(configured && origin === configured);
 }
 
 export function clientKey(request: Request) {
