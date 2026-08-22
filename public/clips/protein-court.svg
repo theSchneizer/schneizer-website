@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="Protein court skit poster">
+  <rect width="720" height="1280" fill="#140a10"/>
+  <rect x="80" y="160" width="560" height="70" fill="#ff2d6a"/>
+  <text x="360" y="208" text-anchor="middle" fill="#efe7d6" font-family="Arial Black, sans-serif" font-size="36">PROTEIN COURT</text>
+  <rect x="250" y="320" width="220" height="280" fill="#d6ff00"/>
+  <rect x="280" y="360" width="160" height="160" fill="#070707"/>
+  <circle cx="360" cy="440" r="28" fill="#efe7d6"/>
+  <path d="M180 720 L360 640 L540 720 L520 980 L200 980 Z" fill="#1b1b1b" stroke="#d6ff00" stroke-width="6"/>
+  <text x="360" y="880" text-anchor="middle" fill="#efe7d6" font-family="Arial Black, sans-serif" font-size="40">GUILTY</text>
+  <text x="360" y="1080" text-anchor="middle" fill="#ff2d6a" font-family="Arial, sans-serif" font-size="28">skipped the shake</text>
+  <text x="60" y="1220" fill="#8d8d8d" font-family="monospace" font-size="22">@theschneizer</text>
+</svg>

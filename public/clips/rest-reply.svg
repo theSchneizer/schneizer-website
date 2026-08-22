@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="Rest period reply poster">
+  <rect width="720" height="1280" fill="#070707"/>
+  <rect x="70" y="80" width="580" height="430" fill="#1a1a1a" stroke="#ff2d6a" stroke-width="8"/>
+  <text x="360" y="220" text-anchor="middle" fill="#8d8d8d" font-family="Arial, sans-serif" font-size="28">THEIR CLIP</text>
+  <text x="360" y="300" text-anchor="middle" fill="#efe7d6" font-family="Arial Black, sans-serif" font-size="42">8 MIN REST</text>
+  <rect x="70" y="560" width="580" height="540" fill="#12180a" stroke="#d6ff00" stroke-width="8"/>
+  <circle cx="360" cy="760" r="90" fill="#efe7d6"/>
+  <path d="M290 860c16-60 124-60 140 0v50H290z" fill="#efe7d6"/>
+  <text x="360" y="1000" text-anchor="middle" fill="#d6ff00" font-family="Arial Black, sans-serif" font-size="36">REPLY</text>
+  <text x="360" y="1055" text-anchor="middle" fill="#efe7d6" font-family="Arial, sans-serif" font-size="26">Sit down. We Schneize now.</text>
+  <text x="60" y="1220" fill="#8d8d8d" font-family="monospace" font-size="22">@theschneizer</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="I'm a Schneizer tee">
+  <rect width="800" height="1000" fill="#0c0c0c"/>
+  <text x="40" y="56" fill="#d6ff00" font-family="monospace" font-size="18">DROP 00 · REAL TEE</text>
+  <path d="M210 210 L320 170 L400 230 L480 170 L590 210 L560 300 L560 820 L240 820 L240 300 Z" fill="#1a1a1a" stroke="#3a3a3a" stroke-width="6"/>
+  <path d="M320 170 L400 230 L480 170" fill="none" stroke="#2a2a2a" stroke-width="6"/>
+  <text x="400" y="470" text-anchor="middle" fill="#efe7d6" font-family="Arial Black, Impact, sans-serif" font-size="54">I'M A</text>
+  <text x="400" y="545" text-anchor="middle" fill="#d6ff00" font-family="Arial Black, Impact, sans-serif" font-size="72">SCHNEIZER</text>
+  <rect x="250" y="575" width="300" height="8" fill="#d6ff00"/>
+  <text x="400" y="920" text-anchor="middle" fill="#8d8d8d" font-family="monospace" font-size="20">THE SCHNEIZER</text>
+</svg>

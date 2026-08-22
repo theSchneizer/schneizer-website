@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #070707;
+  --concrete: #141414;
+  --chalk: #efe7d6;
+  --acid: #d6ff00;
+  --hot: #ff2d6a;
+  --steel: #8d8d8d;
+  --line: rgba(239, 231, 214, 0.14);
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-concrete: var(--concrete);
+  --color-chalk: var(--chalk);
+  --color-acid: var(--acid);
+  --color-hot: var(--hot);
+  --color-steel: var(--steel);
+  --color-line: var(--line);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-anton);
+}
+
+html {
+  background: var(--ink);
+  color: var(--chalk);
+}
+
+body {
+  min-height: 100%;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(214, 255, 0, 0.08), transparent 50%),
+    radial-gradient(900px 500px at -10% 20%, rgba(255, 45, 106, 0.08), transparent 45%),
+    var(--ink);
+  color: var(--chalk);
+  font-family: var(--font-sans), sans-serif;
+}
+
+::selection {
+  background: var(--acid);
+  color: var(--ink);
+}
+
+.display {
+  font-family: var(--font-display), sans-serif;
+  letter-spacing: -0.03em;
+  line-height: 0.82;
+  text-transform: uppercase;
+}
+
+.noise {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  opacity: 0.09;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.tape {
+  background: repeating-linear-gradient(
+    -12deg,
+    transparent,
+    transparent 10px,
+    rgba(214, 255, 0, 0.08) 10px,
+    rgba(214, 255, 0, 0.08) 11px
+  );
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: slide 28s linear infinite;
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes pulse-live {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.live-dot {
+  animation: pulse-live 1.4s ease-in-out infinite;
+}
+
+.sticker {
+  box-shadow: 4px 4px 0 var(--acid);
+}
+
+.sticker-hot {
+  box-shadow: 4px 4px 0 var(--hot);
+}

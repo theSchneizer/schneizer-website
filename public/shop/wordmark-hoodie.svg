@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Schneizer wordmark hoodie">
+  <rect width="800" height="1000" fill="#0a0a0a"/>
+  <text x="40" y="56" fill="#d6ff00" font-family="monospace" font-size="18">CORE</text>
+  <path d="M250 250 L310 180 L400 230 L490 180 L550 250 L580 340 L580 860 L220 860 L220 340 Z" fill="#161616" stroke="#2c2c2c" stroke-width="6"/>
+  <path d="M330 200 Q400 280 470 200" fill="#111" stroke="#2c2c2c" stroke-width="6"/>
+  <rect x="360" y="430" width="80" height="90" fill="#111" stroke="#2c2c2c" stroke-width="4"/>
+  <text x="400" y="620" text-anchor="middle" fill="#d6ff00" font-family="Arial Black, Impact, sans-serif" font-size="46">SCHNEIZER</text>
+  <text x="400" y="920" text-anchor="middle" fill="#8d8d8d" font-family="monospace" font-size="20">BACK PRINT � FLEECE</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Schneiz Sauce bottle">
+  <rect width="800" height="1000" fill="#140c08"/>
+  <text x="40" y="56" fill="#d6ff00" font-family="monospace" font-size="18">SPECIAL RECIPE</text>
+  <rect x="355" y="140" width="90" height="70" rx="8" fill="#2a1a10"/>
+  <rect x="340" y="200" width="120" height="36" rx="6" fill="#d6ff00"/>
+  <path d="M250 250 L550 250 L580 860 L220 860 Z" fill="#8a1a12"/>
+  <path d="M250 250 L550 250 L560 380 L240 380 Z" fill="#d6ff00"/>
+  <text x="400" y="320" text-anchor="middle" fill="#070707" font-family="Arial Black, Impact, sans-serif" font-size="42">SCHNEIZ</text>
+  <text x="400" y="365" text-anchor="middle" fill="#070707" font-family="Arial Black, Impact, sans-serif" font-size="42">SAUCE</text>
+  <text x="400" y="560" text-anchor="middle" fill="#efe7d6" font-family="Arial Black, sans-serif" font-size="28">THE SECRET</text>
+  <text x="400" y="600" text-anchor="middle" fill="#efe7d6" font-family="Arial, sans-serif" font-size="22">talking video approved</text>
+  <circle cx="400" cy="720" r="54" fill="#070707"/>
+  <text x="400" y="730" text-anchor="middle" fill="#d6ff00" font-family="Arial Black, sans-serif" font-size="28">S</text>
+  <text x="400" y="930" text-anchor="middle" fill="#8d8d8d" font-family="monospace" font-size="20">SHAKE � DRIZZLE � SCHNEIZE</text>
+</svg>

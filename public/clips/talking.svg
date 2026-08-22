@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="Talking video poster">
+  <rect width="720" height="1280" fill="#0b0b0b"/>
+  <rect x="0" y="0" width="720" height="90" fill="#111"/>
+  <circle cx="48" cy="45" r="14" fill="#ff2d6a"/>
+  <text x="80" y="54" fill="#efe7d6" font-family="monospace" font-size="22">REC  TALKING</text>
+  <circle cx="360" cy="470" r="170" fill="#d6ff00"/>
+  <circle cx="360" cy="430" r="70" fill="#070707"/>
+  <path d="M230 610c24-110 236-110 260 0v90H230z" fill="#070707"/>
+  <rect x="90" y="820" width="540" height="160" fill="#141414" stroke="#efe7d6" stroke-width="4"/>
+  <text x="360" y="880" text-anchor="middle" fill="#efe7d6" font-family="Arial, sans-serif" font-size="28">so about chest day</text>
+  <text x="360" y="930" text-anchor="middle" fill="#d6ff00" font-family="Arial Black, sans-serif" font-size="34">no dance. just talk.</text>
+  <text x="60" y="1220" fill="#8d8d8d" font-family="monospace" font-size="22">@theschneizer</text>
+</svg>

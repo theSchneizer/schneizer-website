@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-label="Skip day audit reply poster">
+  <rect width="720" height="1280" fill="#070707"/>
+  <rect x="60" y="120" width="600" height="160" fill="#1a1a1a"/>
+  <text x="90" y="180" fill="#8d8d8d" font-family="Arial, sans-serif" font-size="24">story · 14h</text>
+  <text x="90" y="230" fill="#efe7d6" font-family="Arial, sans-serif" font-size="32">rest day fr</text>
+  <rect x="60" y="320" width="600" height="700" fill="#11180c" stroke="#d6ff00" stroke-width="8"/>
+  <circle cx="360" cy="560" r="110" fill="#d6ff00"/>
+  <circle cx="360" cy="530" r="48" fill="#070707"/>
+  <path d="M270 650c18-70 162-70 180 0v40H270z" fill="#070707"/>
+  <text x="360" y="820" text-anchor="middle" fill="#d6ff00" font-family="Arial Black, sans-serif" font-size="44">AUDIT</text>
+  <text x="360" y="890" text-anchor="middle" fill="#efe7d6" font-family="Arial, sans-serif" font-size="28">coffee said otherwise</text>
+  <text x="60" y="1220" fill="#8d8d8d" font-family="monospace" font-size="22">@theschneizer</text>
+</svg>
