@@ -7,18 +7,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "",
     "/shop",
-    "/clips",
-    "/train",
-    "/groqbot",
     "/about",
     "/collab",
-    "/agents",
     "/inner-circle",
     ...products.map((product) => `/shop/${product.slug}`),
   ];
   return paths.map((path) => ({
     url: `${base}${path}`,
-    changeFrequency: "weekly",
+    changeFrequency: "weekly" as const,
     priority: path === "" ? 1 : 0.7,
   }));
 }

@@ -2,45 +2,39 @@ export const brand = {
   name: "The Schneizer",
   handle: "theschneizer",
   short: "The Schneizer",
-  tagline: "Talking. Replies. Schneizing.",
-  oneLiner:
-    "The Schneizer. Talking videos, reply videos, skits, and gym humor. If it is Schneizing, the S stays big.",
-  mission:
-    "Make gym comedy that people send to the group chat, then wear the joke out of the gym.",
-  location: "On TikTok @theschneizer",
+  tagline: "Tee. Sauce. Schneizing.",
+  oneLiner: "The Schneizer. I'm a Schneizer tee. Schneiz Sauce. More drops later.",
+  mission: "Sell the joke people already wear and the sauce they already heard about.",
+  location: "TikTok and Instagram @theschneizer",
   email: "hello@theschneizer.com",
   collabEmail: "brands@theschneizer.com",
   socials: {
     tiktok: "https://www.tiktok.com/@theschneizer",
-    instagram: "https://www.instagram.com/theschneizer",
+    instagram: "https://www.instagram.com/theschneizer/",
     youtube: "https://www.youtube.com/@theschneizer",
     x: "https://x.com/theschneizer",
   },
   stats: [
-    { label: "Format", value: "Talking" },
-    { label: "Also", value: "Replies" },
-    { label: "Ritual", value: "Schneizing" },
-    { label: "Lane", value: "Gym humor" },
+    { label: "Apparel", value: "The tee" },
+    { label: "Pantry", value: "The sauce" },
+    { label: "Next", value: "Shoes later" },
+    { label: "S", value: "Always big" },
   ],
   phrases: [
-    "SCHNEIZING IN SESSION",
+    "I'M A SCHNEIZER",
+    "SCHNEIZ SAUCE",
     "THE SCHNEIZER",
-    "TALKING VIDEOS",
-    "REPLY VIDEOS",
-    "GYM HUMOR ONLY",
     "S ALWAYS BIG",
-    "SKIT THEN SET",
-    "NO QUIET REST PERIODS",
+    "MORE DROPS COMING",
   ],
 } as const;
 
 export type SocialPlatform = keyof typeof brand.socials;
 
 export const nav = [
-  { href: "/clips", label: "Clips" },
   { href: "/shop", label: "Shop" },
-  { href: "/train", label: "Train" },
-  { href: "/groqbot", label: "Groqbot" },
-  { href: "/collab", label: "Brands" },
-  { href: "/agents", label: "Agents" },
+  { href: "/shop#apparel", label: "Apparel" },
+  { href: "/shop#sauce", label: "Sauce" },
+  { href: "https://www.instagram.com/theschneizer/", label: "Instagram", external: true },
+  { href: "https://www.tiktok.com/@theschneizer", label: "TikTok", external: true },
 ] as const;

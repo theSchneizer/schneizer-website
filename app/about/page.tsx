@@ -16,12 +16,7 @@ export default function AboutPage() {
           and the S stays big.
         </p>
         <p>
-          He talks to camera. He replies to rest-day stories. He builds a fictional routine until it
-          feels real. Then he still trains.
-        </p>
-        <p>
-          This site is HQ. Shop the tees. Steal a program. Talk to the Groqbot. If you are a brand,
-          bring a budget. If you are an agent, there is a door for you too.
+          This site is the shop. I'm a Schneizer tee. Schneiz Sauce. More later.
         </p>
         <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-steel">
           {brand.location}

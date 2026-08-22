@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Skip day tank">
-  <rect width="800" height="1000" fill="#1a0810"/>
-  <text x="40" y="56" fill="#ff2d6a" font-family="monospace" font-size="18">MEME</text>
-  <path d="M270 230 L330 200 L400 260 L470 200 L530 230 L510 320 L510 820 L290 820 L290 320 Z" fill="#ff2d6a"/>
-  <path d="M330 200 L400 260 L470 200" fill="none" stroke="#070707" stroke-width="6"/>
-  <text x="400" y="500" text-anchor="middle" fill="#070707" font-family="Arial Black, Impact, sans-serif" font-size="40">SKIP DAY</text>
-  <text x="400" y="555" text-anchor="middle" fill="#070707" font-family="Arial Black, Impact, sans-serif" font-size="40">IS A MYTH</text>
-  <text x="400" y="920" text-anchor="middle" fill="#8d8d8d" font-family="monospace" font-size="20">DROPPED ARMHOLES</text>
-</svg>

@@ -4,7 +4,7 @@ export function GET(request: Request) {
   const origin = new URL(request.url).origin;
   return json({
     name: "the-schneizer",
-    description: "Official Schneizer HQ for brand, shop, clips, and media kit.",
+    description: "Official Schneizer shop for brand, merch, and media kit.",
     transport: "http",
     url: `${origin}/api/mcp`,
     endpoints: {

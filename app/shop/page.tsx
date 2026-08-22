@@ -1,24 +1,26 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MerchArt } from "@/components/merch-art";
-import { merch, money, programs } from "@/lib/catalog";
+import { apparel, money, sauces } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "Shop",
-  description: "Official Schneizer merch and training programs.",
+  description: "I'm a Schneizer tee and Schneiz Sauce.",
 };
 
 function Grid({
+  id,
   title,
   items,
 }: {
+  id: string;
   title: string;
-  items: ReturnType<typeof merch>;
+  items: ReturnType<typeof apparel>;
 }) {
   return (
-    <section className="mx-auto max-w-6xl px-4 py-16">
+    <section id={id} className="mx-auto max-w-6xl px-4 py-16">
       <h1 className="display text-7xl sm:text-8xl">{title}</h1>
-      <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-10 grid gap-4 sm:grid-cols-2">
         {items.map((product) => (
           <Link key={product.slug} href={`/shop/${product.slug}`} className="border border-line">
             <MerchArt slug={product.slug} className="aspect-[4/5]" />
@@ -40,9 +42,9 @@ function Grid({
 export default function ShopPage() {
   return (
     <>
-      <Grid title="MERCH" items={merch()} />
+      <Grid id="apparel" title="APPAREL" items={apparel()} />
       <div className="border-t border-line">
-        <Grid title="TRAIN" items={programs()} />
+        <Grid id="sauce" title="SAUCE" items={sauces()} />
       </div>
     </>
   );

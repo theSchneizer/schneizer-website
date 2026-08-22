@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Pump Protocol tee">
-  <rect width="800" height="1000" fill="#10140a"/>
-  <text x="40" y="56" fill="#d6ff00" font-family="monospace" font-size="18">DROP 01</text>
-  <path d="M210 210 L320 170 L400 230 L480 170 L590 210 L560 300 L560 820 L240 820 L240 300 Z" fill="#d6ff00"/>
-  <path d="M320 170 L400 230 L480 170" fill="none" stroke="#070707" stroke-width="6"/>
-  <text x="400" y="480" text-anchor="middle" fill="#070707" font-family="Arial Black, Impact, sans-serif" font-size="48">PUMP</text>
-  <text x="400" y="540" text-anchor="middle" fill="#070707" font-family="Arial Black, Impact, sans-serif" font-size="48">PROTOCOL</text>
-  <text x="400" y="920" text-anchor="middle" fill="#8d8d8d" font-family="monospace" font-size="20">240GSM � OVERSIZED</text>
-</svg>

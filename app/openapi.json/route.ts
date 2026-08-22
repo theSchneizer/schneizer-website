@@ -20,8 +20,6 @@ export function GET(request: Request) {
           responses: { "200": { description: "OK" }, "404": { description: "Missing" } },
         },
       },
-      "/api/v1/clips": { get: { summary: "Clips", responses: { "200": { description: "OK" } } } },
-      "/api/v1/programs": { get: { summary: "Programs", responses: { "200": { description: "OK" } } } },
       "/api/v1/media-kit": { get: { summary: "Media kit", responses: { "200": { description: "OK" } } } },
       "/api/v1/leads": {
         post: {

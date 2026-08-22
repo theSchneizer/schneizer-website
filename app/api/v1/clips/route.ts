@@ -1,4 +1,3 @@
-import { clips } from "@/lib/catalog";
 import { corsHeaders, json } from "@/lib/http";
 
 export function OPTIONS() {
@@ -6,5 +5,5 @@ export function OPTIONS() {
 }
 
 export function GET() {
-  return json({ clips }, { headers: corsHeaders() });
+  return json({ clips: [] }, { headers: corsHeaders() });
 }

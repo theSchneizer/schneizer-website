@@ -1,5 +1,5 @@
 import { brand } from "@/lib/brand";
-import { clips, getProduct, money, products } from "@/lib/catalog";
+import { getProduct, money, products } from "@/lib/catalog";
 import { addLead } from "@/lib/store";
 import { agentLeadSchema } from "@/lib/validation";
 
@@ -30,16 +30,16 @@ const tools: Tool[] = [
   },
   {
     name: "list_products",
-    description: "List merch and training programs with prices.",
+    description: "List shop products with prices.",
     inputSchema: {
       type: "object",
       properties: {
-        kind: { type: "string", enum: ["merch", "program", "all"] },
+        kind: { type: "string", enum: ["apparel", "sauce", "all"] },
       },
       additionalProperties: false,
     },
     run: (args) => {
-      const kind = args.kind === "merch" || args.kind === "program" ? args.kind : "all";
+      const kind = args.kind === "apparel" || args.kind === "sauce" ? args.kind : "all";
       return products
         .filter((product) => kind === "all" || product.kind === kind)
         .map((product) => ({
@@ -72,19 +72,6 @@ const tools: Tool[] = [
       }
       return { ...product, price: money(product.priceCents) };
     },
-  },
-  {
-    name: "list_clips",
-    description: "List current Schneizer clip hooks for social or recap posts.",
-    inputSchema: { type: "object", properties: {}, additionalProperties: false },
-    run: () =>
-      clips.map((clip) => ({
-        id: clip.id,
-        title: clip.title,
-        caption: clip.caption,
-        kind: clip.kind,
-        tiktok: clip.tiktok,
-      })),
   },
   {
     name: "get_media_kit",
@@ -120,16 +107,12 @@ const tools: Tool[] = [
 export function mediaKit() {
   return {
     creator: brand.name,
-    niche: "Bodybuilding, gym humor, short clips",
-    formats: ["TikTok", "Reels", "Shorts", "Site drops", "Groqbot shoutouts"],
-    offers: ["Merch collabs", "Program sponsorships", "Clip integrations", "Site homepage takeovers"],
+    niche: "Bodybuilding, gym humor, merch",
+    formats: ["TikTok", "Reels", "Shorts", "Site drops"],
+    offers: ["Merch collabs", "Sauce drops", "Site homepage takeovers"],
     contact: brand.collabEmail,
-    agentEndpoints: {
-      llms: "/llms.txt",
-      openapi: "/openapi.json",
-      mcp: "/api/mcp",
-      rest: "/api/v1",
-    },
+    shop: products.map((product) => product.slug),
+    socials: brand.socials,
   };
 }
 
@@ -172,7 +155,7 @@ export function readResource(uri: string) {
     return mediaKit();
   }
   if (uri === "schneizer://catalog") {
-    return { products, clips };
+    return { products };
   }
   return null;
 }

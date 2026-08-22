@@ -2,13 +2,13 @@ import type { NextConfig } from "next";
 
 const productionCsp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://www.tiktok.com https://www.tiktokcdn.com",
+  "script-src 'self' 'unsafe-inline'",
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob: https://*.tiktokcdn.com https://*.tiktokcdn-us.com https://www.tiktok.com",
+  "img-src 'self' data: blob:",
   "font-src 'self' data:",
-  "connect-src 'self' https://api.groq.com https://www.tiktok.com https://*.tiktok.com",
-  "media-src 'self' blob: https://*.tiktokcdn.com https://*.tiktokcdn-us.com",
-  "frame-src 'self' https://www.tiktok.com https://www.tiktokw.us",
+  "connect-src 'self' https://api.groq.com",
+  "media-src 'self' blob:",
+  "frame-src 'none'",
   "object-src 'none'",
   "base-uri 'self'",
   "frame-ancestors 'none'",

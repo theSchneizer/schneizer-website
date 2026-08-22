@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Acid drop shorts">
-  <rect width="800" height="1000" fill="#10140a"/>
-  <text x="40" y="56" fill="#d6ff00" font-family="monospace" font-size="18">TRAIN</text>
-  <path d="M220 340 H580 V430 H560 L600 780 H430 L400 500 L370 780 H200 L240 430 H220 Z" fill="#111" stroke="#d6ff00" stroke-width="8"/>
-  <rect x="220" y="340" width="360" height="40" fill="#d6ff00"/>
-  <text x="400" y="290" text-anchor="middle" fill="#efe7d6" font-family="Arial Black, sans-serif" font-size="36">7 INCH</text>
-  <text x="400" y="900" text-anchor="middle" fill="#8d8d8d" font-family="monospace" font-size="20">ACID STITCH</text>
-</svg>

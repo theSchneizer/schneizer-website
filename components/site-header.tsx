@@ -6,6 +6,35 @@ import { nav } from "@/lib/brand";
 import { useCart } from "@/lib/cart";
 import { cn } from "@/lib/cn";
 
+function NavLink({
+  href,
+  label,
+  external,
+  onClick,
+}: {
+  href: string;
+  label: string;
+  external?: boolean;
+  onClick?: () => void;
+}) {
+  const className =
+    "font-mono text-[11px] uppercase tracking-[0.22em] text-chalk/70 transition-colors hover:text-acid";
+
+  if (external) {
+    return (
+      <a href={href} target="_blank" rel="noopener noreferrer" className={className} onClick={onClick}>
+        {label}
+      </a>
+    );
+  }
+
+  return (
+    <Link href={href} className={className} onClick={onClick}>
+      {label}
+    </Link>
+  );
+}
+
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const cart = useCart();
@@ -18,13 +47,12 @@ export function SiteHeader() {
         </Link>
         <nav className="hidden items-center gap-6 md:flex">
           {nav.map((item) => (
-            <Link
+            <NavLink
               key={item.href}
               href={item.href}
-              className="font-mono text-[11px] uppercase tracking-[0.22em] text-chalk/70 transition-colors hover:text-acid"
-            >
-              {item.label}
-            </Link>
+              label={item.label}
+              external={"external" in item && item.external}
+            />
           ))}
         </nav>
         <div className="flex items-center gap-2">
@@ -47,16 +75,15 @@ export function SiteHeader() {
         </div>
       </div>
       <div className={cn("border-t border-line md:hidden", open ? "block" : "hidden")}>
-        <nav className="flex flex-col px-4 py-3">
+        <nav className="flex flex-col gap-3 px-4 py-3">
           {nav.map((item) => (
-            <Link
+            <NavLink
               key={item.href}
               href={item.href}
+              label={item.label}
+              external={"external" in item && item.external}
               onClick={() => setOpen(false)}
-              className="py-2 font-mono text-xs uppercase tracking-[0.22em] text-chalk/80"
-            >
-              {item.label}
-            </Link>
+            />
           ))}
         </nav>
       </div>
