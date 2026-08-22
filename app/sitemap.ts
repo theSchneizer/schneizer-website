@@ -7,6 +7,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "",
     "/shop",
+    "/shop/apparel",
+    "/shop/sauce",
     "/about",
     "/collab",
     "/inner-circle",

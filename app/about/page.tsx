@@ -10,17 +10,12 @@ export default function AboutPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16">
       <h1 className="display text-7xl">THE SCHNEIZER</h1>
-      <div className="mt-8 space-y-5 text-sm leading-7 text-chalk/80">
+      <div className="mt-8 space-y-5 text-sm leading-7 text-ink/80">
         <p>
-          The Schneizer. Talking videos, reply videos, skits, and gym humor. The word is Schneizing,
-          and the S stays big.
+          I am The Schneizer. I make talking videos, reply videos, skits, and gym humor. The word
+          is Schneizing.
         </p>
-        <p>
-          This site is the shop. I'm a Schneizer tee. Schneiz Sauce. More later.
-        </p>
-        <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-steel">
-          {brand.location}
-        </p>
+        <p>TikTok and Instagram {brand.handle}.</p>
       </div>
     </div>
   );

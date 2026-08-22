@@ -74,3 +74,18 @@ export function sauces() {
 export function featuredMerch() {
   return products.filter((product) => product.featured);
 }
+
+export const categories = [
+  {
+    slug: "apparel",
+    name: "Apparel",
+    href: "/shop/apparel",
+    image: "/shop/apparel-cover.jpg",
+  },
+  {
+    slug: "sauce",
+    name: "Sauce",
+    href: "/shop/sauce",
+    image: "/shop/sauce-cover.jpg",
+  },
+] as const;

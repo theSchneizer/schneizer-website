@@ -31,14 +31,14 @@ export default async function ProductPage({ params }: Props) {
     <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 lg:grid-cols-2">
       <MerchArt slug={product.slug} className="min-h-[32rem] aspect-[4/5]" priority />
       <div>
-        <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-acid">{product.tag}</p>
+        <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-ink/60">{product.tag}</p>
         <h1 className="display mt-3 text-6xl sm:text-7xl">{product.name}</h1>
-        <p className="mt-4 text-2xl text-acid">{money(product.priceCents)}</p>
-        <p className="mt-5 text-sm leading-7 text-chalk/75">{product.details}</p>
+        <p className="mt-4 text-2xl text-ink">{money(product.priceCents)}</p>
+        <p className="mt-5 text-sm leading-7 text-ink/75">{product.details}</p>
         <div className="mt-8">
           <AddToBag product={product} />
         </div>
-        <Link href="/shop" className="mt-8 inline-block font-mono text-[11px] uppercase tracking-[0.2em] text-steel">
+        <Link href="/shop" className="mt-8 inline-block font-mono text-[11px] uppercase tracking-[0.2em] text-ink/60">
           Back to shop
         </Link>
       </div>

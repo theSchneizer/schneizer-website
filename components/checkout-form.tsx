@@ -9,14 +9,14 @@ export function CheckoutForm() {
   const [orderId, setOrderId] = useState<string | null>(null);
 
   if (cart.items.length === 0 && status !== "ok") {
-    return <p className="text-sm text-chalk/70">Bag is empty. Go pick a tee first.</p>;
+    return <p className="text-sm text-ink/70">Bag is empty. Go pick a tee first.</p>;
   }
 
   if (status === "ok") {
     return (
-      <div className="border border-acid bg-concrete p-6">
-        <p className="display text-5xl text-acid">LOCKED IN</p>
-        <p className="mt-3 text-sm leading-6 text-chalk/80">
+      <div className="border border-ink bg-ink p-6 text-acid">
+        <p className="display text-5xl">LOCKED IN</p>
+        <p className="mt-3 text-sm leading-6 text-acid/80">
           Order recorded. When Stripe is connected this becomes a real charge. Until then we have
           your drop request and will fulfill from the list.
         </p>

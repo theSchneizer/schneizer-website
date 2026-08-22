@@ -24,7 +24,7 @@ const anton = Anton({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
   title: {
-    default: `${brand.name} · Official HQ`,
+    default: brand.name,
     template: `%s · ${brand.name}`,
   },
   description: brand.oneLiner,
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     "merch",
   ],
   openGraph: {
-    title: `${brand.name} · Official HQ`,
+    title: brand.name,
     description: brand.oneLiner,
     type: "website",
     locale: "en_US",

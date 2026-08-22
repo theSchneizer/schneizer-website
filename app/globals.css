@@ -6,8 +6,8 @@
   --chalk: #efe7d6;
   --acid: #d6ff00;
   --hot: #ff2d6a;
-  --steel: #8d8d8d;
-  --line: rgba(239, 231, 214, 0.14);
+  --steel: #2a2a2a;
+  --line: rgba(7, 7, 7, 0.22);
 }
 
 @theme inline {
@@ -24,17 +24,14 @@
 }
 
 html {
-  background: var(--ink);
-  color: var(--chalk);
+  background: var(--acid);
+  color: var(--ink);
 }
 
 body {
   min-height: 100%;
-  background:
-    radial-gradient(1200px 600px at 80% -10%, rgba(214, 255, 0, 0.08), transparent 50%),
-    radial-gradient(900px 500px at -10% 20%, rgba(255, 45, 106, 0.08), transparent 45%),
-    var(--ink);
-  color: var(--chalk);
+  background: var(--acid);
+  color: var(--ink);
   font-family: var(--font-sans), sans-serif;
 }
 

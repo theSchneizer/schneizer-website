@@ -35,17 +35,17 @@ export function WaitlistForm({ source }: { source: "inner-circle" | "landing" })
         required
         autoComplete="email"
         placeholder="your@email"
-        className="flex-1 border border-line bg-ink px-3 py-3 text-sm outline-none focus:border-acid"
+        className="flex-1 border border-ink bg-ink px-3 py-3 text-sm text-acid outline-none placeholder:text-acid/50"
       />
       <button
         type="submit"
         disabled={status === "busy"}
-        className="bg-acid px-5 py-3 font-mono text-xs uppercase tracking-[0.2em] text-ink disabled:opacity-50"
+        className="bg-ink px-5 py-3 font-mono text-xs uppercase tracking-[0.2em] text-acid disabled:opacity-50"
       >
-        Join the inner circle
+        Subscribe
       </button>
       {status === "ok" ? (
-        <p className="self-center font-mono text-[10px] uppercase tracking-[0.18em] text-acid">
+        <p className="self-center font-mono text-[10px] uppercase tracking-[0.18em] text-ink">
           You are in.
         </p>
       ) : null}
